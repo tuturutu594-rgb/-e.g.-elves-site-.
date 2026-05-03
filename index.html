@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elves Cycling | High Performance Carbon</title>
+    <style>
+        :root {
+            --accent: #00ffcc; /* Neon teal for that 'Elves' look */
+            --dark: #121212;
+            --gray: #1e1e1e;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            margin: 0;
+            background-color: var(--dark);
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            height: 60vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&q=80&w=1000') center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero-text h1 {
+            font-size: 3.5rem;
+            margin: 0;
+            letter-spacing: -2px;
+            text-transform: uppercase;
+        }
+
+        .hero-text span { color: var(--accent); }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .specs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: var(--gray);
+            padding: 25px;
+            border-radius: 12px;
+            border-bottom: 3px solid var(--accent);
+            transition: 0.3s;
+        }
+
+        .card:hover { transform: translateY(-10px); }
+
+        .card h3 { color: var(--accent); margin-top: 0; }
+
+        .image-placeholder {
+            width: 100%;
+            height: 200px;
+            background: #333;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .btn {
+            background: var(--accent);
+            color: var(--dark);
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="hero-text">
+        <h1>ELVES <span>CYCLING</span></h1>
+        <p>Uncompromising Aerodynamics. Signature Style.</p>
+        <a href="#frames" class="btn">Explore Framesets</a>
+    </div>
+</header>
+
+<div class="container" id="frames">
+    <section>
+        <h2>Why Choose Elves?</h2>
+        <p>Known for pushing the boundaries of carbon fiber engineering, Elves offers UCI-approved frames that combine stiff power transfer with eye-catching chameleon paint finishes.</p>
+    </section>
+
+    <div class="specs-grid">
+        <div class="card">
+            <div class="image-placeholder">FALATH PRO</div>
+            <h3>Falath Pro</h3>
+            <p>The flagship aero road frame. Optimized for speed with fully integrated cable routing and truncated airfoil tubing.</p>
+        </div>
+
+        <div class="card">
+            <div class="image-placeholder">VANYAR</div>
+            <h3>Vanyar</h3>
+            <p>The ultimate climber. Lightweight carbon layup designed to conquer the steepest gradients without sacrificing stiffness.</p>
+        </div>
+
+        <div class="card">
+            <div class="image-placeholder">ORAY</div>
+            <h3>Oray</h3>
+            <p>The versatile all-rounder. Perfect for endurance rides where comfort and reliable geometry are the priority.</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Bicycle Enthusiast Hub | Not affiliated with Elves Bike Co.</p>
+</footer>
+
+</body>
+  </html>
+
